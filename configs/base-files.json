@@ -1,0 +1,22 @@
+{
+  "lm_dense.safetensors": {
+    "bytes": 3968405376,
+    "sha256": "b888f9bf12401d7739606c40b887c3cd3b5b20736b7e7b5b0cb85b46da963a59"
+  },
+  "lm_experts_nvfp4.safetensors": {
+    "bytes": 33266197248,
+    "sha256": "edbeae92973f10e14c4434a88ebd7be10fd12a552d032cf3af10b97507f58592"
+  },
+  "refcomp.safetensors": {
+    "bytes": 565619552,
+    "sha256": "93b39480106cb6f61f00534dc0a81f2cbbdb840f7b07807cae4d7d5cd1ca7509"
+  },
+  "tokenizer.json": {
+    "bytes": 3036237,
+    "sha256": "f0f1e9302ab55ce285973fa7a6da08ac993a64900bdf7156e4eb685add8b3705"
+  },
+  "wave_encoder.safetensors": {
+    "bytes": 434546944,
+    "sha256": "59e3e9aeb0978e8eed388aabc32d673c6d8481ab62c2bc67258fce3bcebc9897"
+  }
+}

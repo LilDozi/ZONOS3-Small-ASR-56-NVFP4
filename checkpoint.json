@@ -1,0 +1,41 @@
+{
+  "base_model": "Zyphra/ZONOS3-Small",
+  "changes": "ASR-only export, retained 56 of 256 experts per MoE layer and matching router rows. Removed audio output and dequantizer weights. See NOTICE.",
+  "experts_per_layer": 56,
+  "files": {
+    "lm_dense.safetensors": {
+      "bytes": 3710421936,
+      "sha256": "7af653cdbf5abb82c62b8d3edfc5f3e83a6932d55fb454e9fceda52c3770ff8e"
+    },
+    "lm_experts_nvfp4.safetensors": {
+      "bytes": 7277001272,
+      "sha256": "cdd383aa3eb2e87680fe2096df44ecbe71fd5832c529d8e10653883bf6e117e7"
+    },
+    "refcomp.safetensors": {
+      "bytes": 510293896,
+      "sha256": "cc21229ff742f4c9e7c0808890d48b98b09b6a3166e0af379b6bb1b7d1844a26"
+    },
+    "selection.json": {
+      "bytes": 21334,
+      "sha256": "fe89d3a53e98b22ab4e34657ca7ccdb9d4b77d6bcf00bdf1751df3ab9fe22bee"
+    },
+    "tokenizer.json": {
+      "bytes": 3036237,
+      "sha256": "f0f1e9302ab55ce285973fa7a6da08ac993a64900bdf7156e4eb685add8b3705"
+    },
+    "wave_encoder.safetensors": {
+      "bytes": 434546944,
+      "sha256": "59e3e9aeb0978e8eed388aabc32d673c6d8481ab62c2bc67258fce3bcebc9897"
+    }
+  },
+  "logical_parameters": 15154342152,
+  "moe_layers": 47,
+  "name": "ZONOS3-Small-ASR-56-NVFP4",
+  "precision": "nvfp4",
+  "release": "v0.1.0-rc.1",
+  "revisions": {
+    "model": "39209811e793187767dc8cd633aee2314c5b44ae",
+    "source": "99ff37c7be173d4f408ccf70aa843b8043643475"
+  },
+  "top_k": 8
+}

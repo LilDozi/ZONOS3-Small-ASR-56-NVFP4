@@ -1,0 +1,13 @@
+weights/
+.cache/
+.venv/
+.env*
+__pycache__/
+*.pyc
+*.safetensors
+*.wav
+*.mp3
+*.mp4
+*.flac
+*.srt
+.DS_Store
